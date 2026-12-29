@@ -2,6 +2,7 @@
 name = "usv-to-xlsx"
 version = "0.4.1"
 edition = "2021"
+rust-version = "1.99"
 authors = ["Joel Parker Henderson <joel@joelparkerhenderson.com>"]
 description = "USV to XLSX: Convert Unicode Separated Values (USV) to Microsoft Excel (XLSX) for data markup, including for spreadsheets, databases, text files, and more."
 readme = "README.md"
